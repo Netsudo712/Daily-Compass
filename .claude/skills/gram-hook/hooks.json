@@ -1,0 +1,186 @@
+{
+ "hooks": [
+  {
+   "n": 1,
+   "name": "Someone Just",
+   "pattern": "Someone just {did something big} with {tool} in {small time or cost}.",
+   "example": "Someone just built a 3D zombie game with ChatGPT in fifty minutes.",
+   "match": "^someone (just )?(built|made|used|turned|got|found|created|designed|wrote|launched|sold|replaced)\\b"
+  },
+  {
+   "n": 2,
+   "name": "Just Killed",
+   "pattern": "{New tool} just killed {old job, app or habit}.",
+   "example": "Claude just killed interior design.",
+   "match": "\\bjust killed\\b"
+  },
+  {
+   "n": 3,
+   "name": "Stop Doing",
+   "pattern": "Stop {common habit}. {Better way} does it in {short time}.",
+   "example": "Stop paying for headshots. One selfie does it in a minute.",
+   "match": "^stop (paying|using|doing|buying|writing|posting|spending|wasting|hiring|making|editing|scrolling past)\\b"
+  },
+  {
+   "n": 4,
+   "name": "Big Name, Tiny Number",
+   "pattern": "{Famous company} spends {huge amount} on {thing}. {Someone ordinary} did it for {tiny amount}.",
+   "example": "Studios spend months on a game trailer. One guy made this one on a plane ride.",
+   "match": "\\b(spends?|spent|pays?|paid|charges?)\\b.*\\b(did|made|built|got) (it|this|one)\\b"
+  },
+  {
+   "n": 5,
+   "name": "You Can Now",
+   "pattern": "You can now {big ability} from {tiny input}.",
+   "example": "You can now redesign your whole room from one phone photo.",
+   "match": "^you can now\\b"
+  },
+  {
+   "n": 6,
+   "name": "Used To Take",
+   "pattern": "{Task} used to take {long time}. Now it takes {short time}.",
+   "example": "A week of reel scripts used to take me a whole Sunday. Now it takes ten minutes.",
+   "match": "\\bused to (take|cost)\\b"
+  },
+  {
+   "n": 7,
+   "name": "Free Now",
+   "pattern": "{Thing people paid for} is free now.",
+   "example": "The tool I paid fifty dollars a month for is free now.",
+   "match": "\\b(is|are) (now )?free( now)?\\b"
+  },
+  {
+   "n": 8,
+   "name": "The Price Tag",
+   "pattern": "{Professional} charges {big price} for {thing}. {This} costs {small price}.",
+   "example": "A designer charges five hundred dollars for one room picture. This one cost nothing.",
+   "match": "\\b(charges?|costs?)\\b.*\\b(dollars?|\\$|cents?|nothing|free)\\b"
+  },
+  {
+   "n": 9,
+   "name": "The Hidden Switch",
+   "pattern": "{App} has a setting that {benefit}, and it's off by default.",
+   "example": "Your iPhone has a setting that silences spam calls, and it's off by default.",
+   "match": "\\b(setting|switch|button|toggle)\\b.*\\b(off|hidden|buried)\\b"
+  },
+  {
+   "n": 10,
+   "name": "The Count",
+   "pattern": "{Big number} {people or things} {did something} in {short time}.",
+   "example": "Two hundred thousand people played this game in two days.",
+   "match": "^(\\d[\\d,.]*|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|twenty|thirty|forty|fifty|a hundred|hundreds|thousands|millions|a million|half)\\b"
+  },
+  {
+   "n": 11,
+   "name": "Just Dropped",
+   "pattern": "{Company} just dropped {thing}, and {what it does for you}.",
+   "example": "OpenAI just dropped a model that builds playable games.",
+   "match": "\\bjust (dropped|launched|released|shipped|announced|opened)\\b"
+  },
+  {
+   "n": 12,
+   "name": "Just Cut",
+   "pattern": "{Platform} just {cut, banned or removed} {thing people rely on}.",
+   "example": "Instagram just cut hashtags to five per post.",
+   "match": "\\bjust (cut|banned|removed|blocked|pulled|limited|capped)\\b"
+  },
+  {
+   "n": 13,
+   "name": "Result First",
+   "pattern": "{Finished result}. All it took was {tiny input}.",
+   "example": "This whole kitchen redesign came from one photo and one sentence.",
+   "match": "\\ball it took\\b|\\bcame from (one|a single|\\d+)\\b"
+  },
+  {
+   "n": 14,
+   "name": "Made By Who?",
+   "pattern": "This {impressive thing} was made by {unexpected maker}.",
+   "example": "This game was made by a dad on a plane ride.",
+   "match": "^this .{3,60} was (made|built|designed|written|drawn|coded) by\\b"
+  },
+  {
+   "n": 15,
+   "name": "Swap This",
+   "pattern": "Replace {thing you use} with {better thing}.",
+   "example": "Replace your content calendar with one sentence to Claude.",
+   "match": "^replace\\b"
+  },
+  {
+   "n": 16,
+   "name": "Same Input, Two Results",
+   "pattern": "Same {photo or prompt}, two {tools}. {Which one won and how}.",
+   "example": "Same room photo, two apps. Only one kept the windows where they were.",
+   "match": "^same \\w+"
+  },
+  {
+   "n": 17,
+   "name": "The Insider Rule",
+   "pattern": "{Profession} won't tell you {useful fact}.",
+   "example": "Recruiters won't tell you a robot reads your resume first.",
+   "match": "\\bwon'?t tell you\\b"
+  },
+  {
+   "n": 18,
+   "name": "First Time Ever",
+   "pattern": "For the first time, {tool} can {new action}.",
+   "example": "For the first time, Claude can go through Instagram for you.",
+   "match": "^for the first time\\b"
+  },
+  {
+   "n": 19,
+   "name": "The Mistake Price",
+   "pattern": "{One small mistake} just cost {someone} {amount}.",
+   "example": "One missing line in a contract just cost me three thousand dollars.",
+   "match": "\\bjust cost\\b|\\bcost (me|him|her|them|us)\\b"
+  },
+  {
+   "n": 20,
+   "name": "Exactly How",
+   "pattern": "Here's exactly how to {result} in the next {number} seconds.",
+   "example": "Here's exactly how to set it up in the next thirty seconds.",
+   "match": "^here'?s exactly how\\b"
+  },
+  {
+   "n": 21,
+   "name": "The Deadline",
+   "pattern": "{Thing} {ends or changes} on {date}.",
+   "example": "Your free trial ends on the first of the month, and it renews at full price.",
+   "match": "\\b(ends|expires|shuts down|goes away|changes|stops) (on|in|this|next|at)\\b"
+  },
+  {
+   "n": 22,
+   "name": "Just Got",
+   "pattern": "{Tool you already use} just got {new feature}.",
+   "example": "Instagram just got a way to show a reel to strangers before your followers.",
+   "match": "\\bjust got\\b"
+  },
+  {
+   "n": 23,
+   "name": "It Runs It For You",
+   "pattern": "{Tool} now runs your {account, inbox or chore} for you.",
+   "example": "Claude now runs your whole Instagram for you.",
+   "match": "\\bruns your\\b|\\bruns (the|their) (whole|entire)\\b"
+  },
+  {
+   "n": 24,
+   "name": "Number Against Number",
+   "pattern": "{Big number} against {small number}.",
+   "example": "Two hundred dollars a month against zero.",
+   "match": "\\b(vs\\.?|versus|against)\\b"
+  },
+  {
+   "n": 25,
+   "name": "Hiding In Plain Sight",
+   "pattern": "{Feature} has been in {app} for {time}, and almost nobody uses it.",
+   "example": "This button has been in your phone's camera for years, and almost nobody uses it.",
+   "match": "\\bfor (years|\\w+ years)\\b.*\\bnobody\\b|\\balmost nobody uses\\b"
+  },
+  {
+   "n": 26,
+   "name": "And That's The Small Part",
+   "pattern": "{Impressive fact}. And that's the smallest thing it does.",
+   "example": "Claude writes your reel scripts. And that's the smallest of the thirteen things it does.",
+   "match": "\\bsmallest (thing|part|of)\\b|\\bthat'?s not even the\\b"
+  }
+ ]
+}
